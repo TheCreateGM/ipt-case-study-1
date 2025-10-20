@@ -1,0 +1,23 @@
+# Exclude documentation files (except README.md)
+*.txt
+*.md
+!README.md
+*.pdf
+*.docx
+*.doc
+
+# Java compiled files
+*.class
+bin/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Zip files
+*.zip
