@@ -178,11 +178,6 @@ NoteApplication/
 - Add input validation for better security
 - Implement session management for multi-user support
 
-## Credits
-- **Course**: DFP50273 - Integrative Programming and Technologies
-- **Institution**: Polytechnic Sultan Mizan Zainal Abidin
-- **Department**: Information and Communication Technology
-
 ## License
 This project is created for educational purposes.
 
